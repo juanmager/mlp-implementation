@@ -44,6 +44,3 @@ predicciones = mlp.predecir(X)
 print("\n=== RESULTADOS ===")
 for i in range(len(X)):
     print(f"Dígito: {i}, Esperado: {y[i][0]}, Predicción: {predicciones[i][0]}")
-    
-    
-print("\nCapas ocultas:", mlp.capas)
